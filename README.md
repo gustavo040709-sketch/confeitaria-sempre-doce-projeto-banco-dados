@@ -19,3 +19,6 @@ A confeitaria sempre doce criar um site, para vender os seus produtos, que são 
 - Telefone
 - Endereço
 - Texto de Mensagem
+
+## Modelagem Conceitual
+![![alt text](image-1.png)](modelo-conceitual-v1.png)
